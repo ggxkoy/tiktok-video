@@ -1,0 +1,4 @@
+interface:
+  display_name: "唐佳琪牛仔"
+  short_description: "Urban night cowboy video prompt workflow"
+  default_prompt: "Use $tang-jiaqi-cowboy to create Tang Jiaqi cowboy-style video material prompts."
