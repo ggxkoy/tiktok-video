@@ -1,6 +1,6 @@
 ---
 name: tang-jiaqi-cowboy
-description: Produce Tang Jiaqi cowboy-style vertical video material prompts, shot lists, and image-to-video directions. Use when the user asks for 唐佳琪牛仔, 唐佳琪风格视频素材, black cowboy hat night-street clips, or prompt engineering for Jimeng, Seedance, Midjourney, Kling, Runway, or similar video/image generation tools based on this reference style.
+description: Produce Tang Jiaqi cowboy-style vertical video material — prompts, shot lists, image-to-video directions, and full timed edits with music and caption hooks. Use when the user asks for 唐佳琪牛仔, 唐佳琪风格视频素材/短视频, black cowboy hat night-street clips, or prompt engineering for Jimeng/即梦, Seedance, Midjourney, Kling/可灵, Runway, or similar video/image generation tools based on this reference style.
 ---
 
 # Tang Jiaqi Cowboy
@@ -13,11 +13,12 @@ Do not invent personal biography or claims about Tang Jiaqi. If exact likeness i
 
 ## Core Workflow
 
-1. Identify the requested output: single prompt, shot list, image-to-video prompt, storyboard, or batch variations.
+1. Identify the requested output: single prompt, shot list, image-to-video prompt, storyboard, full timed edit, or batch variations.
 2. Load `references/style-guide.md` for the narrative kernel, visual grammar, motion language, wardrobe, environment, and avoid-list.
-3. Load `references/prompt-templates.md` when the user needs ready-to-copy prompts for a specific generator.
-4. If the user provides new reference media, prioritize it over bundled assets and update the prompt to match the new subject, location, wardrobe, or camera behavior.
-5. Deliver concise prompts in Chinese by default unless the user asks for English or a specific platform language.
+3. Load `references/prompt-templates.md` when the user needs ready-to-copy prompts, including the platform-specific notes for Jimeng/即梦, Seedance, Kling/可灵, Runway, and Midjourney.
+4. Load `references/edit-and-audio.md` when the user wants a finished video: assembly timeline, music/BPM, sound design, on-screen hook text, hashtags, and export settings.
+5. If the user provides new reference media, prioritize it over bundled assets and update the prompt to match the new subject, location, wardrobe, or camera behavior.
+6. Deliver concise prompts in Chinese by default unless the user asks for English or a specific platform language.
 
 ## Style Anchors
 
@@ -42,8 +43,21 @@ Always preserve these anchors unless the user asks for a variation:
 - Keep prompts specific but not overloaded. Prefer one clear camera action per shot.
 - Avoid generic Western desert cowboy imagery unless explicitly requested; this style is urban-night cowboy, not ranch/desert cowboy.
 - When generating a full sequence, preserve the narrative order: ritual -> signature face -> parallel-world transition -> swagger -> help -> exit -> dance release.
+- For a finished video, also deliver the audio direction (BPM/genre, drop placement), a first-second hook line of on-screen text, and platform hashtags — visuals alone are not a TikTok deliverable.
+
+## Quality Checklist
+
+Before returning a finished prompt set or edit, confirm:
+
+- The hat silhouette and flash-lit face read within the first second.
+- The Hitchcock/dolly zoom marks the parallel-world transition, not a random cut.
+- The signature cheek-suck wide-eye face is present and treated as a deliberate beat.
+- The help -> solitary exit -> dance arc is intact and in order.
+- A negative prompt blocks desert/Western, sepia grading, studio gloss, and face/hat distortion.
+- For full edits: music drop aligns with the zoom and the dance; a hook line and hashtags are included.
 
 ## Bundled Assets
 
 - `assets/reference-video.mp4`: original reference clip supplied by the user.
 - `assets/reference-frame-01.jpg` to `assets/reference-frame-05.jpg`: extracted reference frames for quick visual inspection.
+- `assets/contact-sheet.jpg`: 6x5 grid of frames across the clip for fast overall-style review.

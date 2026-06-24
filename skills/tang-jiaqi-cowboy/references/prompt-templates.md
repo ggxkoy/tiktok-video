@@ -29,7 +29,43 @@ Negative prompt: changing identity, changing hat shape, changing outfit color, d
 ## Chinese Short Prompt
 
 ```text
-竖屏9:16手机夜景视频，唐佳琪牛仔风格，本质是“西格玛男人的自我修养”。参考人物穿黑色牛仔帽、黑色高领、黑皮衣、黑靴子，先戴上帽子和耳机，像完成身份启动仪式；随后吸脸颊、眼睛睁大，做出标志性表情；镜头用希区柯克变焦，让观众像穿越到平行世界。进入平行世界后，他以城市牛仔姿态克制地嘚瑟，在女生需要帮助时毫不犹豫伸出援手；完成帮助后挥一挥衣袖独自离开，最后因为压不住内心的快乐与骄傲，跳一段短舞表现自律和骄傲。手机闪光灯直打，夜景地标和彩灯背景，真实手持短视频质感。
+竖屏9:16手机夜景视频，唐佳琪牛仔风格，本质是“西格玛男人的自我修养”。参考人物戴黑色宽檐牛仔帽、可选黑框眼镜，穿黑色高领、黑皮衣、黑靴子，先戴上帽子和耳机，像完成身份启动仪式；随后吸脸颊、眼睛睁大，做出标志性表情；镜头用希区柯克变焦，让观众像穿越到平行世界。进入平行世界后，他以城市牛仔姿态克制地嘚瑟，在女生需要帮助时毫不犹豫伸出援手；完成帮助后挥一挥衣袖独自离开，最后因为压不住内心的快乐与骄傲，跳一段短舞表现自律和骄傲。背景是广州塔彩虹灯光与珠江夜景，手机闪光灯直打，真实手持短视频质感。
 
 反向：荒漠西部片、马、酒馆、套索、复古棕黄色调、影棚写真、过度磨皮、脸部变形、帽檐畸形、动作过猛。
 ```
+
+## Platform-Specific Notes
+
+Adapt the prompts above to each generator. The wardrobe, narrative, and negative
+list stay constant; only phrasing, controls, and length change.
+
+- **即梦 / Jimeng (Seedance engine):** Accepts long Chinese prompts well. Lead with
+  the subject and wardrobe, then one camera move per generation. Set 9:16, 5s,
+  and reuse a seed once a look is good. For likeness, use 图生视频 (image-to-video)
+  with a user reference frame rather than text-only.
+- **Seedance (ByteDance):** Same engine as Jimeng; keep one dominant motion verb.
+  Strong with the Hitchcock/dolly-zoom beat — name it explicitly ("dolly zoom,
+  background compresses"). 5-10s segments, stitch in edit.
+- **可灵 / Kling:** Use image-to-video with "Motion Brush"/camera-control for the
+  follow walk and the zoom. Keep the prompt short; Kling overcooks long prompts.
+  Good for the dance beat — describe rhythm, not choreography.
+- **Runway (Gen-3/Gen-4):** Write in English, image-to-video, short imperative
+  motion ("subject walks toward camera, handheld, slight push-in"). Use the camera
+  controls for the zoom instead of describing it in text. 5-10s, upscale after.
+- **Midjourney (stills only, for image-to-video source frames):** Generate the
+  hat/face/jacket keyframes, then feed them to a video model. Append
+  `--ar 9:16 --style raw`. Example:
+  `young man, black wide-brim cowboy hat, optional black-framed glasses, black
+  turtleneck and black leather jacket, direct on-camera flash, Guangzhou Canton
+  Tower rainbow lights behind, wet night promenade, handheld phone-photo look,
+  cheek-suck wide-eye expression --ar 9:16 --style raw`.
+
+## Batch Variations
+
+When asked for a batch, change exactly one dimension per item and keep the rest
+fixed so the set stays recognizable:
+
+- Location: Canton Tower base / Liede Bridge / Haixinsha promenade / metro exit / skyline overlook.
+- Camera move: low-angle boot step-in / side follow / front follow push-in / Hitchcock zoom / orbit.
+- Action: hat-and-earbud ritual / signature face / help moment / solitary exit / dance.
+- Mood: calm-cold / playful-smug / triumphant after helping.

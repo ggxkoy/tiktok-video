@@ -20,15 +20,17 @@ The look is an urban night cowboy persona: black cowboy hat, dark fitted top, bl
 
 ## Wardrobe
 
-- Black cowboy hat with a strong brim silhouette.
+- Black cowboy hat with a strong wide brim silhouette.
+- Optional black-framed glasses; they appear in many reference frames and reinforce the everyday-guy-as-sigma contrast. Keep or drop them, but stay consistent within one clip.
 - Black high-neck or crew-neck fitted top.
-- Black leather jacket, bomber, biker jacket, or structured dark coat.
+- Black leather jacket, bomber, biker jacket, or structured dark coat (often slightly oversized/suede-look).
 - Black leather boots; use close-up boot shots for transitions.
 - Optional dark jeans or slim trousers; avoid blue-denim dominance unless the user asks for a denim-heavy version.
 
 ## Environment
 
-- Nighttime city landmark, riverside walkway, plaza, bridge, metro exit, or promenade.
+- Reference location is a Guangzhou Pearl River setting: Canton Tower (广州塔) with rainbow LED lighting, the riverside promenade, and Liede-Bridge / Haixinsha-style skyline. Use this as the default unless the user names another city.
+- Generalizes to any nighttime city landmark, riverside walkway, plaza, bridge, metro exit, or promenade.
 - Neon, rainbow tower lighting, warm street lamps, skyline points, passing taxis, and scattered pedestrians.
 - Pavement can be wet or glossy for reflections.
 - Background should remain recognizable but secondary to the hat silhouette and face/upper-body flash lighting.
